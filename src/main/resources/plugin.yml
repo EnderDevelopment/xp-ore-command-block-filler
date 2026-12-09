@@ -1,0 +1,13 @@
+name: OreFiller
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+commands:
+  fillmine:
+    description: Fills a mining area with random ores in exchange for XP levels.
+    usage: /fillmine <radius>
+    permission: orefiller.use
+permissions:
+  orefiller.use:
+    description: Allows using /fillmine.
+    default: true
